@@ -4,8 +4,8 @@ This repository tracks my progress, notes, and hands-on projects as I work throu
 
 ## Roadmap Modules
 - [x] **Phase 1:** Python Foundations
-- [ ] **Phase 2:** Data Science Libraries (NumPy, Pandas, Matplotlib) 
-- [ ] **Phase 3:** Machine Learning & Scikit-learn
+- [x] **Phase 2:** Data Science Libraries (NumPy, Pandas, Matplotlib) 
+- [currently] **Phase 3:** Machine Learning & Scikit-learn
 - [ ] **Phase 4:** Deep Learning with PyTorch
 - [ ] **Phase 5:** Computer Vision
 
